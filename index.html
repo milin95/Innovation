@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Restaurants in Melbourne</title>
+<meta name="description" content="Top Melbourne restaurants by cuisine and area, ranked by Google reviews.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Best Restaurants in Melbourne</h1>
+  <p id="updated">Ranked by Google review rating</p>
+</header>
+<section class="controls">
+  <input id="q" type="search" placeholder="Search restaurants…" aria-label="Search">
+  <select id="cuisine" aria-label="Cuisine"></select>
+  <select id="area" aria-label="Area"></select>
+  <select id="sort" aria-label="Sort">
+    <option value="rating">Highest rating</option>
+    <option value="reviews">Most reviews</option>
+    <option value="name">Name A–Z</option>
+  </select>
+</section>
+<p id="count" class="count"></p>
+<main id="list"></main>
+<footer>Ratings from Google reviews. Check opening hours and bookings before you go.</footer>
+<script src="app.js"></script>
+</body>
+</html>
