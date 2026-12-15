@@ -161,6 +161,48 @@
    "area": "Brunswick",
    "rating": null,
    "reviews": null
+  },
+  {
+   "name": "Bombay Bar (Highpoint)",
+   "cuisine": "Indian",
+   "area": "Maribyrnong",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "name": "Melbourne Mirchi",
+   "cuisine": "Indian",
+   "area": "Maribyrnong",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "name": "Aangan",
+   "cuisine": "Indian",
+   "area": "West Footscray",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "name": "Dosa Hut",
+   "cuisine": "Indian",
+   "area": "West Footscray",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "name": "Akshaya Indian Restaurant",
+   "cuisine": "Indian",
+   "area": "Braybrook",
+   "rating": null,
+   "reviews": null
+  },
+  {
+   "name": "Indian Star",
+   "cuisine": "Indian",
+   "area": "Moonee Ponds",
+   "rating": null,
+   "reviews": null
   }
  ]
 }
