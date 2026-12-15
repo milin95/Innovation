@@ -29,7 +29,7 @@ export function RestaurantCard({ r, rank }: { r: Restaurant; rank?: number }) {
       </div>
       <CardContent className="flex flex-1 flex-col gap-3">
         <div>
-          <h3 className="text-lg font-semibold leading-tight">{r.name}</h3>
+          <h3 className="text-xl font-medium leading-tight">{r.name}</h3>
           <p className="mt-1 flex items-center gap-1 text-sm text-muted-foreground">
             <MapPin className="size-3.5" /> {r.area}, Melbourne
           </p>

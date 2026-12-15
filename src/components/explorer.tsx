@@ -53,7 +53,7 @@ export function Explorer() {
             <span className="grid size-8 place-items-center rounded-lg bg-primary text-primary-foreground">
               <ChefHat className="size-5" />
             </span>
-            <span className="hidden sm:inline">Melbourne Eats</span>
+            <span className="hidden font-heading text-lg tracking-tight sm:inline">Melbourne Eats</span>
           </a>
           <div className="relative mx-auto w-full max-w-md">
             <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
@@ -80,10 +80,10 @@ export function Explorer() {
           <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-sm backdrop-blur">
             <Utensils className="size-4" /> {restaurants.length} restaurants · {cuisines.length} cuisines
           </p>
-          <h1 className="max-w-2xl text-4xl font-bold tracking-tight md:text-5xl">
+          <h1 className="max-w-2xl text-5xl leading-[1.05] md:text-7xl">
             Find Melbourne&apos;s best restaurants
           </h1>
-          <p className="mt-4 max-w-xl text-lg text-white/80">
+          <p className="mt-5 max-w-xl text-lg font-light text-white/85">
             Browse by cuisine and suburb, ranked by Google reviews.
           </p>
           <div className="mt-6 flex flex-wrap gap-2">
